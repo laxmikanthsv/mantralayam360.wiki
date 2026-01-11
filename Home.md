@@ -1,1 +1,1 @@
-Welcome to the mantralayam360 wiki!
+Welcome to the mantralayam360
